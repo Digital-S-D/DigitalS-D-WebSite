@@ -130,23 +130,34 @@ test("os segmentos de navegação existem nos caminhos planos pedidos pelo naveg
   }
 });
 
-test("os três casos têm idiomas pareados, contato e evidências sem expor o código privado", () => {
-  for (const slug of ["erick-tattoo", "advocacia-digital", "odontohub"]) {
+test("os três casos apresentam benefícios, tecnologias e contato nos dois idiomas", () => {
+  const cases = [
+    { slug: "erick-tattoo", pt: "Do primeiro olhar ao pedido de orçamento.", en: "From the first impression to a quote request.", tech: "React · TypeScript · Vite · Motion", published: true },
+    { slug: "advocacia-digital", pt: "Uma presença profissional que inspira confiança.", en: "A professional presence that inspires confidence.", tech: "Astro · TypeScript · Tailwind CSS", published: false },
+    { slug: "odontohub", pt: "Mais clareza para organizar o dia a dia.", en: "More clarity for everyday work.", tech: "Next.js · React · TypeScript · Tailwind CSS", published: false },
+  ];
+  for (const { slug, pt: ptHeading, en: enHeading, tech, published } of cases) {
     const pt = pages.find(page => page.path === `/portfolio/${slug}/`);
     const en = pages.find(page => page.path === `/en/portfolio/${slug}/`);
     assert.ok(pt && en, slug);
-    for (const page of [pt, en]) {
+    for (const [page, heading, techLabel, demoLabel] of [
+      [pt, ptHeading, "Tecnologias utilizadas", "fictícios"],
+      [en, enHeading, "Technologies used", "fictional"],
+    ]) {
       const alternates = Array.from(page.html.matchAll(/<link\b[^>]*>/g), ([tag]) => attributes(tag)).filter(link => link.rel === "alternate");
       assert.ok(alternates.some(link => link.hrefLang === "en" && link.href === en.url), page.path);
       assert.ok(alternates.some(link => link.hrefLang === "pt-BR" && link.href === pt.url), page.path);
       const visible = decode(page.html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "").replace(/<[^>]*>/g, " "));
-      assert.match(visible, /Álvaro Marinho/);
-      assert.match(visible, /Arthur Leite/);
-      assert.doesNotMatch(page.html, /https:\/\/github\.com\/Digital-S-D\/OdontoHub/);
+      assert.ok(visible.includes(heading), page.path);
+      assert.ok(visible.includes(techLabel), page.path);
+      assert.ok(visible.includes(tech), page.path);
+      assert.doesNotMatch(visible, /Do problema proposto à entrega|Participação e responsabilidade|Decisões da implementação|Entrega e evidências|Limites desta versão|Implementation decisions|Participation and responsibility|Delivery and evidence|Limits of this version/);
+      if (!published) assert.ok(visible.includes(demoLabel), page.path);
+      assert.doesNotMatch(page.html, /https:\/\/github\.com\/Digital-S-D\/OdontoHub|https:\/\/github\.com\/erickhtatoo/);
+      assert.ok(decode(page.html).includes("/?servico="), page.path);
     }
     assert.ok(en.html.includes('lang="en"'));
     assert.ok(en.html.includes("mailto:digitalsd.contato@gmail.com"));
-    assert.match(decode(en.html), /Implementation decisions|Evidence/);
     assert.equal(meta(en.html, "og:locale")[0], "en_US");
   }
 });

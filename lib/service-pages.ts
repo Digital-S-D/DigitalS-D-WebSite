@@ -27,14 +27,14 @@ export const SERVICE_PAGES = {
     },
   },
   landing: {
-    path: "/landing-pages/", interest: "Landing Page", casePath: "/portfolio/alvorada/", caseName: "Construtora Alvorada",
+    path: "/landing-pages/", interest: "Landing Page", casePath: "/portfolio/erick-tattoo/", caseName: "Erick Tattoo",
     pt: {
       title: "Criação de landing pages para campanhas | Digital S&D",
-      description: "Landing pages para apresentar uma oferta e orientar o contato. Conheça materiais, escopo, limites e o projeto demonstrativo Alvorada da Digital S&D.",
+      description: "Landing pages para apresentar uma oferta e orientar o contato. Conheça materiais, escopo, limites e o projeto publicado Erick Tattoo da Digital S&D.",
       heading: "Landing pages com uma oferta e um próximo passo claro",
       intro: "Para pequenas empresas e autônomos que precisam reunir uma oferta em uma página e orientar o visitante a pedir contato, conversar ou se cadastrar. Começamos pelo objetivo da campanha, sem prometer uma taxa de conversão.",
       sections: [
-        { title: "Uma página dedicada a uma decisão", text: "Uma landing page concentra a mensagem de uma oferta, seus diferenciais, as dúvidas mais importantes e uma ação principal. Em uma campanha imobiliária, por exemplo, pode apresentar opções de planta e levar ao contato; o caso Alvorada explora esse cenário com dados fictícios. Se o objetivo for explicar vários serviços e a empresa em profundidade, considere um site institucional." },
+        { title: "Uma página dedicada a uma decisão", text: "Uma landing page concentra a mensagem de uma oferta, seus diferenciais, as dúvidas mais importantes e uma ação principal. No projeto Erick Tattoo, por exemplo, o portfólio apresenta o estilo do artista e orienta o visitante a solicitar um orçamento pelo WhatsApp. Se o objetivo for explicar vários serviços e a empresa em profundidade, considere um site institucional." },
         { title: "O que pode fazer parte da entrega", text: "Organizamos a sequência das seções, a apresentação responsiva, as chamadas e o caminho de contato aprovado na proposta. Formulário, WhatsApp, cadastro, CRM ou eventos de campanha precisam ter seu funcionamento e destino definidos; não presumimos integrações incluídas. Criação da página é diferente de gestão de anúncios: mídia, verba e tráfego não estão automaticamente contratados." },
         { title: "O que precisamos saber sobre sua oferta", text: "Qual é a oferta, para quem ela serve e o que deve acontecer depois do clique? Reúna condições autorizadas, imagens, identidade visual e referências. Se você já anuncia, traga a mensagem dos anúncios para manter a coerência da página. A equipe ajuda a identificar o que falta; redação, imagens licenciadas e produção adicional são combinadas no escopo, sem inventar benefícios ou depoimentos." },
         { title: "Como avaliar e manter a página", text: "Antes da entrega, combinamos se haverá medição e quais ações contam como contato. Um clique não comprova uma mensagem recebida, e o desempenho depende também da oferta, do público e do tráfego. Testes A/B, acompanhamento de campanha e otimização contínua precisam de contratação específica. Investimento e prazo consideram seções, materiais, integrações e revisões; atualização, hospedagem e suporte seguem a proposta." },
@@ -42,11 +42,11 @@ export const SERVICE_PAGES = {
     },
     en: {
       title: "Landing page development for campaigns | Digital S&D",
-      description: "Landing pages that present an offer and guide enquiries. Explore materials, scope, limitations and Digital S&D’s Alvorada demonstration project.",
+      description: "Landing pages that present an offer and guide enquiries. Explore materials, scope, limitations and Digital S&D’s published Erick Tattoo project.",
       heading: "Landing pages with one offer and a clear next step",
       intro: "For small businesses and independent professionals who need to bring an offer together on one page and guide visitors towards an enquiry, conversation or registration. We start with the campaign goal without promising a conversion rate.",
       sections: [
-        { title: "One page dedicated to a decision", text: "A landing page focuses on an offer, its benefits, the most important questions and one main action. For example, a property campaign might present floor-plan options and lead to an enquiry; the Alvorada case explores this scenario with fictional data. If your goal is to explain several services and the business in depth, consider a business website." },
+        { title: "One page dedicated to a decision", text: "A landing page focuses on an offer, its benefits, the most important questions and one main action. For example, the Erick Tattoo portfolio presents the artist’s style and guides visitors to request a quote via WhatsApp. If your goal is to explain several services and the business in depth, consider a business website." },
         { title: "What the delivery can include", text: "We organise section order, responsive presentation, calls to action and the contact path approved in the proposal. Forms, WhatsApp, registration, CRM or campaign events need their behaviour and destination defined; integrations are not assumed to be included. Building the page is different from managing advertising: media, ad spend and traffic management are not automatically contracted." },
         { title: "What we need to know about your offer", text: "What is the offer, who is it for and what should happen after a click? Gather authorised terms, images, brand identity and references. If you already advertise, share the ad messaging so the page remains consistent. The team helps identify gaps; copywriting, licensed images and additional production are agreed in scope, without inventing benefits or testimonials." },
         { title: "How to assess and maintain the page", text: "Before delivery, we agree whether measurement is included and which actions count as enquiries. A click does not prove a message was received, and performance also depends on the offer, audience and traffic. A/B testing, campaign monitoring and continuous optimisation need specific agreement. Investment and timing reflect sections, materials, integrations and revisions; updates, hosting and support follow the proposal." },

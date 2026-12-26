@@ -7,14 +7,18 @@ export const ADVOCACIA_DIGITAL = {
   repository: "https://github.com/Digital-S-D/advocacia-digital",
 };
 
-export const ALVORADA = {
-  title: "Construtora Alvorada",
-  href: "/portfolio/alvorada",
-  category: "Projeto demonstrativo · Landing page",
-  description: "Uma apresentação imobiliária com identidade inspirada em arquitetura, comparação de apartamentos e um percurso até o contato.",
-  cover: "/images/portfolio/alvorada/visao-geral.webp",
-  illustration: "/images/portfolio/alvorada/fachada.svg",
-  repository: "https://github.com/Digital-S-D/Construtora-Alvorada_LandingPage",
+export const ERICK_TATTOO = {
+  title: "Erick Tattoo",
+  href: "/portfolio/erick-tattoo",
+  category: "Projeto publicado · Landing page",
+  description: "Portfólio autoral de tatuagens, apresentação do artista e solicitação de orçamento pelo WhatsApp.",
+  cover: "/images/portfolio/erick-tattoo/visao-geral.webp",
+  mobileCover: "/images/portfolio/erick-tattoo/mobile.webp",
+  mobileWidth: 875,
+  mobileHeight: 1600,
+  website: "https://ericktatoo.pages.dev/",
+  width: 1333,
+  height: 926,
 };
 export const ODONTOHUB = {
   title: "OdontoHub",
@@ -23,9 +27,9 @@ export const ODONTOHUB = {
   description: "Interfaces de agenda, pacientes e personalização para explorar uma rotina odontológica com dados fictícios.",
   cover: "/images/portfolio/odontohub/visao-geral.webp",
   gallery: [
-    { id: "agenda", title: "Uma agenda, diferentes leituras", description: "Visualizações por dia, semana, mês e lista, com horários de atendimento e checagem de conflitos na demonstração.", image: "agenda.webp", alt: "Agenda real da demonstração OdontoHub, com controles de data e visualizações dos agendamentos fictícios." },
-    { id: "prontuario", title: "O contexto do atendimento reunido", description: "Prontuário, odontograma e anamnese conectados à navegação do paciente. Os registros exibidos são fictícios.", image: "prontuario.webp", alt: "Prontuário demonstrativo do OdontoHub com odontograma e seleção dos dentes." },
-    { id: "visao-geral", title: "Um panorama do dia", description: "Indicadores e agenda com dados constantes de exemplo. O financeiro é ilustrativo: esta versão não implementa movimentações, recebimentos ou pagamentos.", image: "visao-geral.webp", alt: "Visão geral do OdontoHub com agenda e indicadores fictícios; não há módulo de transações conectado." },
-    { id: "personalizacao", title: "Cor e tema lembrados no navegador", description: "Seis cores e três temas persistem neste navegador. Nome e logo são prévias locais; as alterações de negócio não são sincronizadas ou salvas em banco.", image: "personalizacao.webp", alt: "Configurações reais do OdontoHub com opções de cor e temas claro, escuro e blackout." },
+    { id: "agenda", title: "Uma agenda, diferentes leituras", description: "Consulte os horários do dia, da semana ou do mês e explore uma visualização em lista para encontrar os compromissos.", image: "agenda.webp", alt: "Agenda real da demonstração OdontoHub, com controles de data e visualizações dos agendamentos fictícios." },
+    { id: "prontuario", title: "O contexto do atendimento reunido", description: "Telas que reúnem histórico, registro dos dentes e informações do atendimento, ilustradas com pacientes fictícios.", image: "prontuario.webp", alt: "Prontuário demonstrativo do OdontoHub com odontograma e seleção dos dentes." },
+    { id: "visao-geral", title: "Um panorama do dia", description: "Indicadores ilustrativos, agenda e atalhos apresentam as informações do dia em uma única visão.", image: "visao-geral.webp", alt: "Visão geral do OdontoHub com agenda e indicadores fictícios; não há módulo de transações conectado." },
+    { id: "personalizacao", title: "Uma interface que acompanha a identidade do negócio.", description: "Experimente seis cores e três temas para visualizar o sistema com um estilo mais próximo à sua marca.", image: "personalizacao.webp", alt: "Configurações reais do OdontoHub com opções de cor e temas claro, escuro e blackout." },
   ],
 };

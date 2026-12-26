@@ -131,7 +131,7 @@ test("os segmentos de navegação existem nos caminhos planos pedidos pelo naveg
 });
 
 test("os três casos têm idiomas pareados, contato e evidências sem expor o código privado", () => {
-  for (const slug of ["alvorada", "advocacia-digital", "odontohub"]) {
+  for (const slug of ["erick-tattoo", "advocacia-digital", "odontohub"]) {
     const pt = pages.find(page => page.path === `/portfolio/${slug}/`);
     const en = pages.find(page => page.path === `/en/portfolio/${slug}/`);
     assert.ok(pt && en, slug);
@@ -214,7 +214,7 @@ test("serviços têm trilha, schema, exemplos e contato no idioma correto; links
       const trail = graphs.find(node => node["@type"] === "BreadcrumbList");
       assert.equal(service.url, page.url);
       assert.equal(trail.itemListElement[1].item, page.url);
-      assert.match(page.html, prefix ? /demonstration project/ : /projeto demonstrativo/);
+      assert.match(page.html, slug === "landing-pages" ? /Erick Tattoo/ : prefix ? /demonstration project/ : /projeto demonstrativo/);
       assert.ok(decode(page.html).includes(`${prefix}/?servico=`));
       assert.ok(decode(page.html).includes(`${prefix}/atendimento/`));
       assert.ok(decode(page.html).includes(`${prefix}/perguntas-frequentes/`));
@@ -252,5 +252,20 @@ test("o formulário evita GET nativo e tem alternativa sem JavaScript nos dois i
     assert.equal(forms[0].method, "dialog", path);
     assert.match(html, /<noscript>/);
     assert.match(html, /mailto:digitalsd.contato@gmail.com/);
+  }
+});
+
+test("Erick Tattoo substitui Alvorada no destaque, portfólio e landing pages", () => {
+  for (const prefix of ["", "/en"]) {
+    const home = pages.find(p => p.path === `${prefix}/`).html;
+    const landing = pages.find(p => p.path === `${prefix}/landing-pages/`).html;
+    const project = pages.find(p => p.path === `${prefix}/portfolio/erick-tattoo/`).html;
+    assert.match(home, /hero-showcase--single/);
+    assert.ok(home.includes(`${prefix}/portfolio/erick-tattoo`));
+    assert.match(home, /erick-tattoo\/visao-geral\.webp/);
+    assert.ok(landing.includes(`${prefix}/portfolio/erick-tattoo/`));
+    assert.match(project, /https:\/\/ericktatoo\.pages\.dev\//);
+    assert.doesNotMatch(home + landing + project, /Construtora Alvorada|alvorada\.demo|\/images\/portfolio\/alvorada\//);
+    assert.doesNotMatch(project, /github\.com\/erickhtatoo/);
   }
 });

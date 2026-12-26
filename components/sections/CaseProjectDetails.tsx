@@ -19,9 +19,10 @@ export default function CaseProjectDetails({ locale = "pt", slug }: { slug: Case
         <div className="space-y-6"><div><h3 className="font-semibold text-xl mb-3">{t("Entrega e evidências")}</h3><p className="text-gray-300 leading-relaxed mb-3">{t(content.delivery)}</p><p className="text-gray-300 leading-relaxed">{t(content.evidence)}</p></div><div><h3 className="font-semibold text-xl mb-3">{t("Limites desta versão")}</h3><p className="text-gray-300 leading-relaxed">{t(content.limits)}</p></div></div>
       </div>
       <div className="flex flex-wrap gap-x-6 gap-y-3 mt-8">
+        {project.website && <a href={project.website} target="_blank" rel="noopener noreferrer" className="text-blue-300 underline underline-offset-4 py-2">{t("Visitar site publicado")}</a>}
         {project.demo && <a href={localizedHref(project.demo, locale)} className="text-blue-300 underline underline-offset-4 py-2">{t("Abrir demonstração")}</a>}
         {project.repository && <a href={localizedHref(project.repository, locale)} className="text-blue-300 underline underline-offset-4 py-2">{t("Código e instruções para executar")}</a>}
-        {!project.demo && <a href={localizedHref("#telas", locale)} className="text-blue-300 underline underline-offset-4 py-2">{t("Ver capturas da demonstração")}</a>}
+        {!project.demo && !project.website && <a href={localizedHref("#telas", locale)} className="text-blue-300 underline underline-offset-4 py-2">{t("Ver capturas da demonstração")}</a>}
       </div>
     </div>
   </section>;

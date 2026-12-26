@@ -7,14 +7,15 @@ export const ADVOCACIA_DIGITAL = {
   repository: "https://github.com/Digital-S-D/advocacia-digital",
 };
 
-export const ALVORADA = {
-  title: "Construtora Alvorada",
-  href: "/portfolio/alvorada",
-  category: "Projeto demonstrativo · Landing page",
-  description: "Uma apresentação imobiliária com identidade inspirada em arquitetura, comparação de apartamentos e um percurso até o contato.",
-  cover: "/images/portfolio/alvorada/visao-geral.webp",
-  illustration: "/images/portfolio/alvorada/fachada.svg",
-  repository: "https://github.com/Digital-S-D/Construtora-Alvorada_LandingPage",
+export const ERICK_TATTOO = {
+  title: "Erick Tattoo",
+  href: "/portfolio/erick-tattoo",
+  category: "Projeto publicado · Landing page",
+  description: "Portfólio autoral de tatuagens, apresentação do artista e solicitação de orçamento pelo WhatsApp.",
+  cover: "/images/portfolio/erick-tattoo/visao-geral.webp",
+  website: "https://ericktatoo.pages.dev/",
+  width: 1333,
+  height: 926,
 };
 export const ODONTOHUB = {
   title: "OdontoHub",

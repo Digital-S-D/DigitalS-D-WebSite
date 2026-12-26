@@ -1,11 +1,11 @@
-export type CaseSlug = "alvorada" | "advocacia-digital" | "odontohub";
+export type CaseSlug = "erick-tattoo" | "advocacia-digital" | "odontohub";
 type Narrative = {
   subtitle: string; audience: string; problem: string; role: string;
   decisions: string[]; delivery: string; evidence: string; limits: string;
 };
 type CaseStudy = {
   title: string; service: string; stack: string;
-  repository?: string; demo?: string;
+  repository?: string; demo?: string; website?: string;
   cover: string; pt: Narrative; en: Narrative;
 };
 
@@ -13,30 +13,41 @@ const teamPt = "Trabalho da equipe Digital S&D, fundada por Álvaro Marinho e Ar
 const teamEn = "A Digital S&D team project. Álvaro Marinho and Arthur Leite are founders; Álvaro’s role as a founder does not establish sole authorship of the implementation. This case presents the team’s work and the checks performed on this version.";
 
 export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
-  "alvorada": {
-    title: "Construtora Alvorada", service: "Landing Page", stack: "HTML · CSS · JavaScript",
-    repository: "https://github.com/Digital-S-D/Construtora-Alvorada_LandingPage",
-    demo: "https://digital-s-d.github.io/Construtora-Alvorada_LandingPage/",
-    cover: "/images/portfolio/alvorada/visao-geral.webp",
-    pt: {
-      subtitle: "Uma oferta imobiliária organizada para comparação e interesse.",
-      audience: "Público proposto: pessoas comparando apartamentos e empresas que precisam apresentar uma oferta específica.",
-      problem: "Como reunir diferenciais, duas opções de planta e dúvidas em uma página que funcione no celular? O cenário propõe essa necessidade; não veio de uma campanha ou cliente real.",
-      role: teamPt,
-      decisions: ["HTML, CSS e JavaScript mantêm a publicação estática, sem etapa de build do site.", "A identidade usa ilustrações vetoriais, cores e linhas inspiradas em desenho arquitetônico.", "A comparação usa as características das duas plantas; cenários de uso substituem depoimentos inventados.", "Avisos de ficção e um formulário sem envio permitem avaliar a interação com clareza."],
-      delivery: "Uma landing page responsiva, três páginas de apoio, comparação de plantas, FAQ por teclado, navegação mobile e validação local com conclusão de teste e limpeza dos campos.",
-      evidence: "Cinco testes de navegador passaram: avisos e links, validação e limpeza sem envio, telefone/FAQ, bloqueio sem JavaScript e navegação desktop/mobile. Capturas atuais em 1440 e 390 px. Esses testes demonstram comportamento, sem comprovar aumento de vendas.",
-      limits: "Empresa, imóvel, valores e pessoas fictícios. Sem WhatsApp conectado, CRM, reservas ou recebimento de contatos. A ilustração não é um tour. Uma implantação real precisa de conteúdo autorizado, canais e integrações definidos e verificados."
+  "erick-tattoo": {
+    "title": "Erick Tattoo",
+    "service": "Landing Page",
+    "stack": "React · TypeScript · Vite · Motion",
+    "website": "https://ericktatoo.pages.dev/",
+    "cover": "/images/portfolio/erick-tattoo/visao-geral.webp",
+    "pt": {
+      "subtitle": "Uma identidade autoral e um caminho direto para o agendamento.",
+      "audience": "Público: pessoas interessadas em conhecer os trabalhos do tatuador e solicitar um orçamento para sua próxima tatuagem.",
+      "problem": "Como valorizar os trabalhos do artista, apresentar seu estilo e facilitar o primeiro contato em uma única página?",
+      "role": "Trabalho da equipe Digital S&D, fundada por Álvaro Marinho e Arthur Leite. A página publicada identifica a equipe como responsável pelo desenvolvimento.",
+      "decisions": [
+        "Composição editorial com nome em destaque, retrato em preto e branco e tipografia expressiva.",
+        "Galeria organizada por trabalhos e técnicas, com ampliação das fotografias.",
+        "Formulário em quatro etapas que reúne os detalhes da solicitação e encaminha a mensagem pelo WhatsApp.",
+        "React, TypeScript e Vite organizam a interface responsiva; a geração estática apresenta o conteúdo aos buscadores."
+      ],
+      "delivery": "Landing page publicada com apresentação do artista, portfólio, informações sobre as técnicas, formulário de solicitação e canais de contato.",
+      "evidence": "A página publicada foi conferida no navegador; as capturas da abertura e da galeria documentam a interface em funcionamento. A estrutura do formulário e do encaminhamento pelo WhatsApp foi conferida no código.",
+      "limits": "O formulário prepara a mensagem no navegador e abre o WhatsApp. Não há armazenamento de solicitações em banco próprio; não apresentamos métricas de conversão ou resultados comerciais não verificados."
     },
-    en: {
-      subtitle: "A focused property offer, organised for comparison and enquiry.",
-      audience: "Proposed audience: people comparing apartments and businesses that need to present a specific offer.",
-      problem: "How can one mobile-friendly page bring together property features, two layouts and common questions? This is a proposed scenario, rather than a brief from a real client or campaign.",
-      role: teamEn,
-      decisions: ["Plain HTML, CSS and JavaScript keep hosting static without a site build step.", "Vector illustrations, colours and reference lines draw on architectural drawings.", "The comparison uses the two fictional layouts; use scenarios replace fabricated endorsements.", "Visible demo notices and a form that sends nothing make the interaction clear to evaluate."],
-      delivery: "A responsive landing page, three supporting pages, layout comparison, keyboard-operable FAQ, mobile navigation and local validation that clears the form after a test.",
-      evidence: "Five browser tests passed, covering notices and links, validation and clearing without transmission, phone/FAQ behaviour, JavaScript-disabled protection and desktop/mobile navigation. Current screenshots use 1440 and 390 px. No sales or conversion uplift is claimed.",
-      limits: "The company, property, prices and people are fictional. There is no connected WhatsApp, CRM, reservation or enquiry delivery. The illustration is not a video tour. Real deployment requires authorised content, contact channels and verified integrations."
+    "en": {
+      "subtitle": "A distinctive visual identity and a direct path to booking.",
+      "audience": "Audience: people interested in exploring the tattoo artist’s work and requesting a quote for their next tattoo.",
+      "problem": "How can one page showcase the artist’s work and style while making initial contact easier?",
+      "role": "A Digital S&D team project, founded by Álvaro Marinho and Arthur Leite. The published page credits the team for development.",
+      "decisions": [
+        "An editorial composition featuring the artist’s name, a black-and-white portrait and expressive typography.",
+        "A gallery organised by work and technique, with expandable photographs.",
+        "A four-step request form gathers details and prepares a WhatsApp message.",
+        "React, TypeScript and Vite organise the responsive interface; static generation makes content available to search engines."
+      ],
+      "delivery": "A published landing page featuring the artist, portfolio, techniques, request form and contact channels.",
+      "evidence": "The published page was checked in the browser; screenshots of the opening and gallery document the interface in use. The form structure and WhatsApp handoff were checked in the source code.",
+      "limits": "The form prepares a message in the browser and opens WhatsApp. Requests are not stored in a dedicated database; no unverified conversion metrics or commercial results are claimed."
     }
   },
   "advocacia-digital": {

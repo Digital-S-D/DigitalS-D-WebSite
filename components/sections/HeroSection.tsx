@@ -19,13 +19,14 @@ export function HeroSection({ locale = "pt" }: { locale?: Locale } = {}) {
         </div>
         <ul className="hero-benefits">{["Orientação em cada etapa", "Design para sua marca", "Adaptado ao celular"].map(item => <li key={item}><CheckCircle size={16} aria-hidden="true" />{t(item)}</li>)}</ul>
       </div>
-      {/* Featured published project; the screenshot is the real desktop site. */}
-      <Link href={localizedHref(ERICK_TATTOO.href, locale)} className="hero-showcase hero-showcase--single" aria-label={t("Conhecer o projeto Erick Tattoo")}>
+      {/* Real desktop and mobile captures of the published project. */}
+      <Link href={localizedHref(ERICK_TATTOO.href, locale)} className="hero-showcase" aria-label={t("Conhecer o projeto Erick Tattoo")}>
         <div className="showcase-halo" aria-hidden="true" />
         <div className="browser-frame"><div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>ericktatoo.pages.dev</span></div>
           <Image src={`${BASE_PATH}${ERICK_TATTOO.cover}`} alt={t("Captura da abertura do site Erick Tattoo no computador")} width={ERICK_TATTOO.width} height={ERICK_TATTOO.height} preload sizes="(min-width: 1024px) 560px, 90vw" />
         </div>
-        <span className="showcase-caption">{t("Projeto publicado · Erick Tattoo")}<ArrowRight size={16} aria-hidden="true" /></span>
+        <div className="phone-frame"><Image src={`${BASE_PATH}${ERICK_TATTOO.mobileCover}`} alt={t("Captura da abertura do site Erick Tattoo no celular")} width={ERICK_TATTOO.mobileWidth} height={ERICK_TATTOO.mobileHeight} sizes="(min-width: 1024px) 160px, 100px" /></div>
+        <span className="showcase-caption">{t("Projeto publicado · Desktop e mobile")}<ArrowRight size={16} aria-hidden="true" /></span>
       </Link>
     </div>
   </section>;

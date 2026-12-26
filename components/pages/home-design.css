@@ -104,6 +104,3 @@
 /* Anchor device frames to the stage so narrow cards never crop their lower edge. */
 .work-desktop { position:absolute; left:6%; bottom:10%; width:80%; }
 
-/* Published project without a verified mobile screenshot: use the full desktop preview. */
-.home-page a.hero-showcase--single { padding-right: 0; }
-.work-art--single .work-desktop { width: 88%; max-width: 88%; }

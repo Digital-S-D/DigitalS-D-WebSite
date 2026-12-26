@@ -260,7 +260,11 @@ test("Erick Tattoo substitui Alvorada no destaque, portfólio e landing pages", 
     const home = pages.find(p => p.path === `${prefix}/`).html;
     const landing = pages.find(p => p.path === `${prefix}/landing-pages/`).html;
     const project = pages.find(p => p.path === `${prefix}/portfolio/erick-tattoo/`).html;
-    assert.match(home, /hero-showcase--single/);
+    assert.doesNotMatch(home, /hero-showcase--single|work-art--single/);
+    const mobileImages = html => Array.from(html.matchAll(/<img\b[^>]*>/g), ([tag]) => attributes(tag)).filter(img => img.src?.includes("/images/portfolio/erick-tattoo/mobile.webp"));
+    assert.equal(mobileImages(home).length, 2, `${prefix || "/"}: destaque e portfólio`);
+    assert.equal(mobileImages(project).length, 1, `${prefix || "/"}: página do projeto`);
+    assert.ok(existsSync(join(out, "images/portfolio/erick-tattoo/mobile.webp")));
     assert.ok(home.includes(`${prefix}/portfolio/erick-tattoo`));
     assert.match(home, /erick-tattoo\/visao-geral\.webp/);
     assert.ok(landing.includes(`${prefix}/portfolio/erick-tattoo/`));

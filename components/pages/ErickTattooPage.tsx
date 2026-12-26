@@ -49,14 +49,18 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
               <h2 id="erick-telas" className="font-sora font-semibold text-3xl mb-5">{t("Trabalhos e identidade do artista")}</h2>
               <p className="text-gray-300 leading-relaxed">{t("A galeria destaca as tatuagens e a apresentação aproxima o visitante do artista.")}</p>
             </div>
-            <div className="grid gap-8">
-              <figure>
+            <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,0.42fr)] md:items-start">
+              <figure className="md:col-span-2">
                 <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/trabalhos.webp`} alt={t("Captura da galeria de trabalhos de Erick Tattoo")} width={1333} height={640} sizes="(min-width: 1024px) 1100px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Galeria de trabalhos e técnicas.")}</figcaption>
               </figure>
               <figure>
                 <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/artista.webp`} alt={t("Apresentação do artista no site Erick Tattoo")} width={1008} height={391} sizes="(min-width: 1024px) 1000px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Apresentação do artista.")}</figcaption>
+              </figure>
+              <figure className="w-full max-w-[360px] mx-auto">
+                <ProjectImage locale={locale} src={`${BASE_PATH}${ERICK_TATTOO.mobileCover}`} alt={t("Captura da abertura do site Erick Tattoo no celular")} width={ERICK_TATTOO.mobileWidth} height={ERICK_TATTOO.mobileHeight} sizes="(min-width: 768px) 320px, 90vw" className="w-full h-auto rounded-xl border border-white/20" />
+                <figcaption className="text-gray-400 text-sm mt-3">{t("Abertura do site na versão mobile.")}</figcaption>
               </figure>
             </div>
           </div>

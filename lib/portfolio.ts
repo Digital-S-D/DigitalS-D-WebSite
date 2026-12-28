@@ -11,14 +11,14 @@ export const ERICK_TATTOO = {
   title: "Erick Tattoo",
   href: "/portfolio/erick-tattoo",
   category: "Projeto publicado · Landing page",
-  description: "Portfólio autoral de tatuagens, apresentação do artista e solicitação de orçamento pelo WhatsApp.",
+  description: "Realismo em preto e cinza, galeria 3D, vídeos de colaborações e pedidos de orçamento pelo WhatsApp.",
   cover: "/images/portfolio/erick-tattoo/visao-geral.webp",
   mobileCover: "/images/portfolio/erick-tattoo/mobile.webp",
-  mobileWidth: 875,
+  mobileWidth: 780,
   mobileHeight: 1600,
   website: "https://ericktatoo.pages.dev/",
-  width: 1333,
-  height: 926,
+  width: 1360,
+  height: 960,
 };
 export const ODONTOHUB = {
   title: "OdontoHub",

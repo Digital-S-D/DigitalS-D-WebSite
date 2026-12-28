@@ -19,23 +19,23 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
     stack: "React · TypeScript · Vite · Motion",
     pt: {
       heading: "Do primeiro olhar ao pedido de orçamento.",
-      intro: "Um site pensado para valorizar a identidade de Erick, inspirar quem procura uma tatuagem e facilitar a conversa com o artista.",
+      intro: "Antes de marcar uma sessão, quem procura um tatuador quer ver de perto o acabamento de cada peça. Foi por aí que começamos o site do Erick.",
       features: [
-        { title: "Uma marca que se destaca", description: "Fotografia, tipografia e uma composição autoral transmitem o estilo do tatuador desde a primeira visita." },
-        { title: "Trabalhos que falam por si", description: "Uma galeria por trabalhos e técnicas permite explorar os detalhes das tatuagens, inclusive pelo celular." },
-        { title: "Contato sem complicação", description: "Um formulário guiado reúne a ideia do cliente e prepara uma mensagem para o WhatsApp do artista." },
+        { title: "Detalhes que dá para ampliar", description: "Na galeria 3D, basta arrastar e tocar em uma foto para ver a luz de um retrato, as sombras das pétalas ou as curvas de uma letra." },
+        { title: "Da ideia à pele", description: "Os vídeos de colaborações mostram etapas que a foto final deixa de fora, como a preparação do desenho e a transferência para a pele." },
+        { title: "Uma conversa que já começa com contexto", description: "O visitante descreve a ideia, o tamanho e o local da tatuagem. O site prepara a mensagem para ele revisar e enviar pelo WhatsApp." },
       ],
-      technology: "O site combina uma estrutura preparada para buscadores, um layout adaptável e animações discretas, com ferramentas que facilitam futuras melhorias.",
+      technology: "As fotos foram otimizadas para a web. Os vídeos só carregam quando o visitante aperta o play, para poupar dados de quem navega pelo celular.",
     },
     en: {
       heading: "From the first impression to a quote request.",
-      intro: "A website designed to highlight Erick’s identity, inspire people looking for a tattoo and make it easy to start a conversation with the artist.",
+      intro: "Before booking a session, people want a close look at the artist’s work. That was our starting point for Erick’s website.",
       features: [
-        { title: "A brand that stands out", description: "Photography, typography and a distinctive composition communicate the artist’s style from the first visit." },
-        { title: "Work that speaks for itself", description: "A gallery of tattoo work and techniques lets visitors explore the details, including on mobile." },
-        { title: "Contact made easy", description: "A guided form gathers the client’s idea and prepares a WhatsApp message for the artist." },
+        { title: "A closer look at the details", description: "Visitors can swipe through the 3D gallery and tap a photo to see the light in a portrait, the shading on a petal or the curves of a letter." },
+        { title: "From sketch to skin", description: "Collaboration videos reveal steps a finished photo leaves out, including how Erick prepares the design and transfers it to skin." },
+        { title: "A useful first message", description: "Visitors describe the idea, size and placement. The site prepares a message for them to review and send via WhatsApp." },
       ],
-      technology: "The site combines a search-engine-friendly structure, an adaptable layout and subtle animations, using tools that support future improvements.",
+      technology: "Photos are optimized for the web. Videos only load when visitors press play, saving mobile data.",
     },
   },
   "advocacia-digital": {

@@ -41,7 +41,7 @@ export default function CustomerCarePage({ locale = "pt" }: { locale?: Locale } 
               <div className="rounded-2xl border border-white/15 bg-brand-navy p-6">
                 <h2 className="font-sora font-semibold text-lg mb-3">{t("Quem atende você")}</h2>
                 <p className="text-gray-300 leading-relaxed">{t(CUSTOMER_CARE.coordination)}</p>
-                <Link href={localizedHref("/sobre", locale)} className="inline-flex py-3 mt-2 text-blue-300 underline underline-offset-4">{t("Conhecer a equipe")}</Link>
+                <Link href={localizedHref("/sobre/", locale)} className="inline-flex py-3 mt-2 text-blue-300 underline underline-offset-4">{t("Conhecer a equipe")}</Link>
               </div>
               <div className="rounded-2xl border border-blue-400/30 bg-brand-blue/10 p-6">
                 <h2 className="font-sora font-semibold text-lg mb-3">{t("Primeira resposta em até 1 dia útil")}</h2>
@@ -108,7 +108,7 @@ export default function CustomerCarePage({ locale = "pt" }: { locale?: Locale } 
               <div className="flex flex-col items-stretch gap-3">
                 <a href={localizedHref(LINKS.whatsappOrcamento, locale)} target="_blank" rel="noopener noreferrer" className="btn-primary justify-center"><MessageCircle size={18} aria-hidden="true" />{t("Conversar pelo WhatsApp")}</a>
                 <a href={localizedHref(`mailto:${COMPANY.email}`, locale)} className="inline-flex items-center gap-2 py-3 text-blue-300 underline underline-offset-4 text-sm break-all"><Mail size={17} className="shrink-0" aria-hidden="true" />{t(COMPANY.email)}</a>
-                <Link href={localizedHref("/perguntas-frequentes", locale)} className="inline-flex items-center gap-2 py-3 text-blue-300 underline underline-offset-4">{t("Ver perguntas frequentes ")}<ArrowRight size={17} aria-hidden="true" /></Link>
+                <Link href={localizedHref("/perguntas-frequentes/", locale)} className="inline-flex items-center gap-2 py-3 text-blue-300 underline underline-offset-4">{t("Ver perguntas frequentes ")}<ArrowRight size={17} aria-hidden="true" /></Link>
               </div>
             </div>
           </div>

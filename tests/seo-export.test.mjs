@@ -202,7 +202,11 @@ test("o HTML inglês não deixa textos portugueses com tradução cadastrada", (
 test("a base factual permanece coerente nos dois idiomas", () => {
   for (const page of pages) {
     const text = decode(page.html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, ""));
-    assert.doesNotMatch(text, /Belo Horizonte|Remote service across Brazil|Atendimento remoto nacional|same technical standard as large agencies|no mesmo padrão técnico das grandes agências/);
+    // The location describes Erick, not the agency.
+    const agencyText = page.path.endsWith("/portfolio/erick-tattoo/")
+      ? text.replace(/Erick Tattoo, tatuador em Belo Horizonte|Erick, tatuador em Belo Horizonte|Belo Horizonte tattoo artist Erick Tattoo|Erick, a tattoo artist in Belo Horizonte/g, "")
+      : text;
+    assert.doesNotMatch(agencyText, /Belo Horizonte|Remote service across Brazil|Atendimento remoto nacional|same technical standard as large agencies|no mesmo padrão técnico das grandes agências/);
     assert.match(text, page.path.startsWith("/en/") ? /Online-only service/ : /Atendimento exclusivamente online/);
   }
   const robots = read(join(out, "robots.txt"));
@@ -224,6 +228,11 @@ test("serviços têm trilha, schema, exemplos e contato no idioma correto; links
       const service = graphs.find(node => node["@type"] === "Service");
       const trail = graphs.find(node => node["@type"] === "BreadcrumbList");
       assert.equal(service.url, page.url);
+      const main = page.html.match(/<main\b[^>]*>(.*?)<\/main>/s)[1];
+      const contact = new URL(decode(main.match(/href="(https:\/\/wa\.me\/[^"]+)"/)[1]));
+      const message = contact.searchParams.get("text");
+      assert.ok(message.startsWith(prefix ? "Hello!" : "Olá!"));
+      assert.ok(message.includes(slug === "landing-pages" ? "landing page" : prefix ? "business website" : "site institucional"));
       assert.equal(trail.itemListElement[1].item, page.url);
       assert.match(page.html, slug === "landing-pages" ? /Erick Tattoo/ : prefix ? /demonstration project/ : /projeto demonstrativo/);
       assert.ok(decode(page.html).includes(`${prefix}/?servico=`));
@@ -235,7 +244,7 @@ test("serviços têm trilha, schema, exemplos e contato no idioma correto; links
     for (const [, raw] of page.html.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
       const url = new URL(decode(raw), page.url);
       if (url.origin !== origin || /\.[a-z0-9]+$/i.test(url.pathname)) continue;
-      const path = url.pathname.endsWith("/") ? url.pathname : `${url.pathname}/`;
+      const path = url.pathname;
       const target = pages.find(p => p.path === path);
       assert.ok(target, `${page.path}: ${raw}`);
       if (url.hash) assert.ok(target.html.includes(`id="${decodeURIComponent(url.hash.slice(1))}"`), raw);

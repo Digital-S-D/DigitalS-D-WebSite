@@ -18,8 +18,8 @@ import {
 
 export const metadata = pageMetadata(
   "/",
-  "Digital S&D | Sites e landing pages para empresas",
-  "Sites e landing pages para pequenas empresas e profissionais autônomos. A equipe Digital S&D orienta você do planejamento à entrega. Conheça os projetos e peça um orçamento.",
+  "Criação de sites e landing pages para empresas | Digital S&D",
+  "Precisa de um site ou de uma página para sua campanha? Compare os formatos, veja projetos da Digital S&D e peça um orçamento online.",
 );
 
 export default function HomePage({ locale = "pt" }: { locale?: Locale } = {}) {

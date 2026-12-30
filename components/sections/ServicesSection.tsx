@@ -41,7 +41,7 @@ export function ServicesSection({ locale = "pt" }: { locale?: Locale } = {}) {
             );
           })}
         </div>
-        <p className="text-gray-400 text-sm mt-5 max-w-3xl">{t("A proposta detalha páginas, seções, integrações, materiais, revisões e publicação. Domínio, hospedagem, ferramentas externas e manutenção têm suas condições informadas separadamente. ")}<Link href={localizedHref("/atendimento", locale)} className="text-blue-300 underline underline-offset-4">{t("Veja como a equipe acompanha você.")}</Link></p>
+        <p className="text-gray-400 text-sm mt-5 max-w-3xl">{t("A proposta detalha páginas, seções, integrações, materiais, revisões e publicação. Domínio, hospedagem, ferramentas externas e manutenção têm suas condições informadas separadamente. ")}<Link href={localizedHref("/atendimento/", locale)} className="text-blue-300 underline underline-offset-4">{t("Veja como a equipe acompanha você.")}</Link></p>
         <div id="solucoes-complementares" className="scroll-mt-28 mt-12 pt-8 border-t border-white/10">
           <details className="service-details"><summary>{t("Seu projeto precisa ir além?")}</summary>
           <div className="grid sm:grid-cols-3 gap-6 mb-5">

@@ -35,7 +35,7 @@ export const COMPANY = {
 export const LINKS = {
   whatsappOrcamento: `https://wa.me/${COMPANY.whatsapp}?text=Olá!+Quero+um+orçamento+para+meu+site`,
   whatsappCustomizado: `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent("Olá! Preciso de uma solução customizada.")}`,
-  about:     "/sobre", // rota da página "Sobre Nós"
+  about:     "/sobre/", // rota da página "Sobre Nós"
 };
 
 // ─── MENU DE NAVEGAÇÃO ────────────────────────────────────────────────
@@ -47,9 +47,9 @@ export const NAV_LINKS = [
   { label: "Início",    href: "/#hero" },
   { label: "Serviços",  href: "/#servicos" },
   { label: "Portfólio", href: "/#portfolio" },
-  { label: "Dúvidas", href: "/perguntas-frequentes" },
-  { label: "Como funciona", href: "/atendimento" },
-  { label: "Quem somos", href: "/sobre" },
+  { label: "Dúvidas", href: "/perguntas-frequentes/" },
+  { label: "Como funciona", href: "/atendimento/" },
+  { label: "Quem somos", href: "/sobre/" },
 ];
 
 // ─── FORMULÁRIO DE CONTATO ────────────────────────────────────────────

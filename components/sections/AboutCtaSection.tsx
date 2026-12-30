@@ -28,7 +28,7 @@ export function AboutCtaSection({ locale = "pt" }: { locale?: Locale } = {}) {
             <Link href={localizedHref("/#contato", locale)} className="btn-primary text-base px-8 py-4">
               {t("Conversar sobre meu site")}<ArrowRight size={18} />
             </Link>
-            <p className="mt-5"><Link href={localizedHref("/atendimento", locale)} className="inline-flex py-3 text-blue-300 underline underline-offset-4">{t("Entender o acompanhamento e as atualizações")}</Link></p>
+            <p className="mt-5"><Link href={localizedHref("/atendimento/", locale)} className="inline-flex py-3 text-blue-300 underline underline-offset-4">{t("Entender o acompanhamento e as atualizações")}</Link></p>
           </div>
         </div>
       </div>

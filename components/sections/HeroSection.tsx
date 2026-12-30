@@ -11,8 +11,8 @@ export function HeroSection({ locale = "pt" }: { locale?: Locale } = {}) {
     <div className="container-custom hero-layout">
       <div className="hero-copy">
         <span className="eyebrow">{t("Design e desenvolvimento web")}</span>
-        <h1>{t("Seu negócio merece ")}<span>{t("uma presença à altura.")}</span></h1>
-        <p>{t("Criamos sites e landing pages com identidade, clareza e orientação em cada etapa.")}</p>
+        <h1>{t("Sites e landing pages ")}<span>{t("para o seu negócio.")}</span></h1>
+        <p>{t("Ajudamos pequenas empresas e autônomos a apresentar seus serviços e receber pedidos de orçamento pelo WhatsApp ou formulário.")}</p>
         <div className="hero-actions">
           <a href="#contato" className="btn-primary">{t("Conversar sobre meu projeto")}<ArrowRight size={18} aria-hidden="true" /></a>
           <a href="#portfolio" className="home-text-link">{t("Ver projetos")}<ArrowRight size={18} aria-hidden="true" /></a>

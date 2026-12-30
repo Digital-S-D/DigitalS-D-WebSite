@@ -31,7 +31,7 @@ export function ProjectPlanSection({ locale = "pt" }: { locale?: Locale } = {}) 
             </li>
           ); })}
         </ol>
-        <Link href={localizedHref("/atendimento", locale)} className="inline-flex min-h-12 items-center gap-2 mt-4 text-blue-300 underline underline-offset-4">{t("Entender o acompanhamento ")}<ArrowRight size={17} aria-hidden="true" /></Link>
+        <Link href={localizedHref("/atendimento/", locale)} className="inline-flex min-h-12 items-center gap-2 mt-4 text-blue-300 underline underline-offset-4">{t("Entender o acompanhamento ")}<ArrowRight size={17} aria-hidden="true" /></Link>
         <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <div className="flex -space-x-2 shrink-0">
@@ -43,7 +43,7 @@ export function ProjectPlanSection({ locale = "pt" }: { locale?: Locale } = {}) 
               <span className="text-white font-semibold">{t(TEAM_MEMBERS.map((member) => member.name).join(" e "))}{t(", fundadores da Digital S&D.")}</span><br />
               {t("Conheça a equipe por trás do trabalho.")}</p>
           </div>
-          <Link href={localizedHref("/sobre", locale)} className="inline-flex items-center gap-2 py-3 text-blue-300 underline underline-offset-4">
+          <Link href={localizedHref("/sobre/", locale)} className="inline-flex items-center gap-2 py-3 text-blue-300 underline underline-offset-4">
             {t("Conhecer a equipe ")}<ArrowRight size={17} aria-hidden="true" />
           </Link>
         </div>

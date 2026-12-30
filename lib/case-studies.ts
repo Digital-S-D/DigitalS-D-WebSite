@@ -21,7 +21,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
       heading: "Do primeiro olhar ao pedido de orçamento.",
       intro: "Antes de marcar uma sessão, quem procura um tatuador quer ver de perto o acabamento de cada peça. Foi por aí que começamos o site do Erick.",
       features: [
-        { title: "Detalhes que dá para ampliar", description: "Na galeria 3D, basta arrastar e tocar em uma foto para ver a luz de um retrato, as sombras das pétalas ou as curvas de uma letra." },
+        { title: "Detalhes que dá para ampliar", description: "Com o fundo claro ou escuro, você pode girar a galeria 3D e ampliar cada foto para ver os fios da juba do leão ou o traço de cada letra." },
         { title: "Nos bastidores das parcerias", description: "Menor Índio, Gaabmonte e Menor Sorriso têm um álbum cada. Basta escolher um nome para ver a sessão em vídeo e comparar com as fotos da tatuagem pronta." },
         { title: "Orçamento pelo WhatsApp", description: "O visitante descreve a ideia, o tamanho e o local da tatuagem. O site prepara a mensagem para ele revisar e enviar pelo WhatsApp." },
       ],
@@ -31,7 +31,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
       heading: "From the first impression to a quote request.",
       intro: "Before booking a session, people want a close look at the artist’s work. That was our starting point for Erick’s website.",
       features: [
-        { title: "A closer look at the details", description: "Visitors can swipe through the 3D gallery and tap a photo to see the light in a portrait, the shading on a petal or the curves of a letter." },
+        { title: "A closer look at the details", description: "In light or dark mode, visitors can spin the 3D gallery and zoom in to see individual hairs in the lion’s mane or the curves of each letter." },
         { title: "Behind the scenes with Erick", description: "Menor Índio, Gaabmonte and Menor Sorriso each have an album. Choose a name to watch the session and compare it with photos of the finished tattoo." },
         { title: "A useful first message", description: "Visitors describe the idea, size and placement. The site prepares a message for them to review and send via WhatsApp." },
       ],

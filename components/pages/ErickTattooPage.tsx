@@ -10,7 +10,7 @@ import { ERICK_TATTOO } from "@/lib/portfolio";
 import { quoteHref } from "@/lib/offers";
 
 const title = "Erick Tattoo — portfólio de tatuagens e vídeos | Digital S&D";
-const description = "Veja o site que criamos para o Erick Tattoo, tatuador em Belo Horizonte, com galeria 3D, vídeos de colaborações e orçamento pelo WhatsApp.";
+const description = "Conheça o site do Erick Tattoo, tatuador em Belo Horizonte, com galeria 3D, fotos e vídeos das parcerias e orçamento pelo WhatsApp.";
 export const metadata = pageMetadata("/portfolio/erick-tattoo/", title, description, {
   url: ERICK_TATTOO.cover, width: ERICK_TATTOO.width, height: ERICK_TATTOO.height, alt: "Captura da abertura do site Erick Tattoo no computador",
 });
@@ -28,7 +28,7 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
               <div>
                 <span className="badge mb-5">{t(ERICK_TATTOO.category)}</span>
                 <h1 className="font-sora font-bold text-4xl md:text-5xl mb-5">Erick Tattoo<span className="block text-gradient text-2xl md:text-3xl mt-4">{t("Realismo em preto e cinza, visto de perto.")}</span></h1>
-                <p className="text-gray-300 text-lg leading-relaxed mb-6">{t("Criamos um portfólio para o Erick, tatuador em Belo Horizonte. No computador ou no celular, dá para explorar os trabalhos, acompanhar uma sessão em vídeo e levar uma ideia direto para o WhatsApp do artista.")}</p>
+                <p className="text-gray-300 text-lg leading-relaxed mb-6">{t("No site que criamos para o Erick, tatuador em Belo Horizonte, você pode ampliar cada traço, acompanhar as sessões e pedir um orçamento pelo WhatsApp.")}</p>
                 <div className="flex flex-wrap gap-3">
                   <a href={ERICK_TATTOO.website} target="_blank" rel="noopener noreferrer" className="btn-primary">{t("Visitar site publicado")}<ArrowRight size={17} aria-hidden="true" /></a>
                   <Link href={localizedHref(quoteHref("Landing Page"), locale)} className="btn-outline">{t("Quero uma landing page ")}</Link>
@@ -60,8 +60,8 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Galeria 3D no celular")}</figcaption>
               </figure>
               <figure className="shrink-0 w-[70%] max-w-[300px] snap-start md:w-full md:mx-auto">
-                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/videos-mobile.webp`} alt={t("Vídeos de colaborações no celular")} width={780} height={1730} sizes="(min-width: 768px) 300px, 70vw" className="w-full h-auto rounded-xl border border-white/20" />
-                <figcaption className="text-gray-400 text-sm mt-3">{t("Vídeos de colaborações no celular")}</figcaption>
+                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/videos-mobile.webp`} alt={t("Parceria com Menor Sorriso no celular")} width={780} height={1730} sizes="(min-width: 768px) 300px, 70vw" className="w-full h-auto rounded-xl border border-white/20" />
+                <figcaption className="text-gray-400 text-sm mt-3">{t("Parceria com Menor Sorriso no celular")}</figcaption>
               </figure>
             </div>
             <h3 className="font-sora text-xl font-semibold mt-10 mb-5">{t("No computador")}</h3>
@@ -71,8 +71,8 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Galeria 3D no computador")}</figcaption>
               </figure>
               <figure>
-                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/colaboracoes.webp`} alt={t("Vídeos de colaborações no computador")} width={1360} height={960} sizes="(min-width: 768px) 540px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
-                <figcaption className="text-gray-400 text-sm mt-3">{t("Vídeos de colaborações no computador")}</figcaption>
+                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/colaboracoes.webp`} alt={t("Parceria com Menor Índio no computador")} width={1360} height={960} sizes="(min-width: 768px) 540px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
+                <figcaption className="text-gray-400 text-sm mt-3">{t("Parceria com Menor Índio no computador")}</figcaption>
               </figure>
               <figure>
                 <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/artista.webp`} alt={t("Erick no estúdio e apresentação do artista")} width={1360} height={710} sizes="(min-width: 768px) 540px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />

@@ -22,8 +22,8 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
       intro: "Antes de marcar uma sessão, quem procura um tatuador quer ver de perto o acabamento de cada peça. Foi por aí que começamos o site do Erick.",
       features: [
         { title: "Detalhes que dá para ampliar", description: "Na galeria 3D, basta arrastar e tocar em uma foto para ver a luz de um retrato, as sombras das pétalas ou as curvas de uma letra." },
-        { title: "Da ideia à pele", description: "Os vídeos de colaborações mostram etapas que a foto final deixa de fora, como a preparação do desenho e a transferência para a pele." },
-        { title: "Uma conversa que já começa com contexto", description: "O visitante descreve a ideia, o tamanho e o local da tatuagem. O site prepara a mensagem para ele revisar e enviar pelo WhatsApp." },
+        { title: "Nos bastidores das parcerias", description: "Menor Índio, Gaabmonte e Menor Sorriso têm um álbum cada. Basta escolher um nome para ver a sessão em vídeo e comparar com as fotos da tatuagem pronta." },
+        { title: "Orçamento pelo WhatsApp", description: "O visitante descreve a ideia, o tamanho e o local da tatuagem. O site prepara a mensagem para ele revisar e enviar pelo WhatsApp." },
       ],
       technology: "As fotos foram otimizadas para a web. Os vídeos só carregam quando o visitante aperta o play, para poupar dados de quem navega pelo celular.",
     },
@@ -32,7 +32,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
       intro: "Before booking a session, people want a close look at the artist’s work. That was our starting point for Erick’s website.",
       features: [
         { title: "A closer look at the details", description: "Visitors can swipe through the 3D gallery and tap a photo to see the light in a portrait, the shading on a petal or the curves of a letter." },
-        { title: "From sketch to skin", description: "Collaboration videos reveal steps a finished photo leaves out, including how Erick prepares the design and transfers it to skin." },
+        { title: "Behind the scenes with Erick", description: "Menor Índio, Gaabmonte and Menor Sorriso each have an album. Choose a name to watch the session and compare it with photos of the finished tattoo." },
         { title: "A useful first message", description: "Visitors describe the idea, size and placement. The site prepares a message for them to review and send via WhatsApp." },
       ],
       technology: "Photos are optimized for the web. Videos only load when visitors press play, saving mobile data.",

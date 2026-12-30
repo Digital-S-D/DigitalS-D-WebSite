@@ -11,7 +11,7 @@ export const ERICK_TATTOO = {
   title: "Erick Tattoo",
   href: "/portfolio/erick-tattoo",
   category: "Projeto publicado · Landing page",
-  description: "Realismo em preto e cinza, galeria 3D, vídeos de colaborações e pedidos de orçamento pelo WhatsApp.",
+  description: "Galeria 3D de tatuagens, álbuns de parcerias e orçamentos pelo WhatsApp.",
   cover: "/images/portfolio/erick-tattoo/visao-geral.webp",
   mobileCover: "/images/portfolio/erick-tattoo/mobile.webp",
   mobileWidth: 780,

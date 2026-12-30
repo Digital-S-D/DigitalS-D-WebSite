@@ -56,7 +56,7 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Abertura do site de Erick no celular")}</figcaption>
               </figure>
               <figure className="shrink-0 w-[70%] max-w-[300px] snap-start md:w-full md:mx-auto">
-                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/galeria-mobile.webp`} alt={t("Galeria 3D no celular")} width={780} height={1350} sizes="(min-width: 768px) 300px, 70vw" className="w-full h-auto rounded-xl border border-white/20" />
+                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/galeria-mobile.webp`} alt={t("Galeria 3D no celular")} width={780} height={2556} sizes="(min-width: 768px) 300px, 70vw" className="w-full h-auto rounded-xl border border-white/20" />
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Galeria 3D no celular")}</figcaption>
               </figure>
               <figure className="shrink-0 w-[70%] max-w-[300px] snap-start md:w-full md:mx-auto">
@@ -67,7 +67,7 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
             <h3 className="font-sora text-xl font-semibold mt-10 mb-5">{t("No computador")}</h3>
             <div className="grid gap-6 md:grid-cols-2">
               <figure className="md:col-span-2">
-                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/trabalhos.webp`} alt={t("Galeria 3D no computador")} width={1360} height={805} sizes="(min-width: 1100px) 1100px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
+                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/trabalhos.webp`} alt={t("Galeria 3D no computador")} width={1360} height={1117} sizes="(min-width: 1100px) 1100px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Galeria 3D no computador")}</figcaption>
               </figure>
               <figure>

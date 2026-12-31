@@ -24,7 +24,7 @@ export function PortfolioSection({ locale = "pt" }: { locale?: Locale } = {}) {
         </div>
         <div className="portfolio-grid">
           {projects.map((project) => (
-            <Link key={project.href} href={localizedHref(project.href, locale)} className="work-card" aria-label={t(project.demonstrative ? `Conhecer o projeto demonstrativo ${project.title}` : `Conhecer o projeto ${project.title}`)}>
+            <Link key={project.href} href={localizedHref(project.href, locale)} className="work-card">
               <div className="work-art">
                 <div className="work-desktop"><Image src={`${BASE_PATH}${project.cover}`} alt={t(project.alt)} width={project.width} height={project.height} sizes="(min-width: 1024px) 360px, (min-width: 640px) 45vw, 90vw" /></div>
                 <div className="work-phone"><Image src={`${BASE_PATH}${project.mobileCover}`} alt={project.demonstrative ? "" : t("Captura da abertura do site Erick Tattoo no celular")} width={project.mobileWidth} height={project.mobileHeight} sizes="100px" /></div>

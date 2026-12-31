@@ -119,7 +119,7 @@ export const FAQ_ITEMS = [
   {
     id: "atendimento-remoto", category: "Recursos e atendimento", home: false,
     question: "Como funciona o atendimento online?",
-    answer: "O atendimento da Digital S&D é exclusivamente online. Reuniões, materiais e aprovações são organizados a distância, pelos canais combinados para o projeto.",
+    answer: "Você pode fazer todo o projeto online, desde a primeira conversa até a aprovação do site. Se sua empresa fica em Belo Horizonte ou na região, podemos avaliar uma reunião presencial caso a caso, mediante agendamento prévio.",
   },
   {
     id: "odontohub", category: "Recursos e atendimento", home: false,

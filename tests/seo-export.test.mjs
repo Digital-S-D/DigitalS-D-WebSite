@@ -206,8 +206,11 @@ test("a base factual permanece coerente nos dois idiomas", () => {
     const agencyText = page.path.endsWith("/portfolio/erick-tattoo/")
       ? text.replace(/Erick Tattoo, tatuador em Belo Horizonte|Erick, tatuador em Belo Horizonte|Belo Horizonte tattoo artist Erick Tattoo|Erick, a tattoo artist in Belo Horizonte/g, "")
       : text;
-    assert.doesNotMatch(agencyText, /Belo Horizonte|Remote service across Brazil|Atendimento remoto nacional|same technical standard as large agencies|no mesmo padrão técnico das grandes agências/);
-    assert.match(text, page.path.startsWith("/en/") ? /Online-only service/ : /Atendimento exclusivamente online/);
+    const locationChecked = page.path.endsWith("/perguntas-frequentes/")
+      ? agencyText.replace(/Se sua empresa fica em Belo Horizonte ou na região, podemos avaliar uma reunião presencial caso a caso|If your business is in or near Belo Horizonte, we can discuss an in-person meeting on a case-by-case basis/g, "")
+      : agencyText;
+    assert.doesNotMatch(locationChecked, /exclusivamente online|online-only service|Belo Horizonte|Remote service across Brazil|Atendimento remoto nacional|same technical standard as large agencies|no mesmo padrão técnico das grandes agências/);
+    assert.match(text, page.path.startsWith("/en/") ? /Online service/ : /Atendimento online/);
   }
   const robots = read(join(out, "robots.txt"));
   assert.match(robots, /OAI-SearchBot/);

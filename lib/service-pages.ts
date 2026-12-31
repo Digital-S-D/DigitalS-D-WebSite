@@ -5,7 +5,7 @@ export const SERVICE_PAGES = {
       title: "Criação de sites para pequenas empresas | Digital S&D",
       description: "Veja quando escolher um site institucional, o que influencia o preço e como comparar propostas. Peça um orçamento para sua empresa pelo WhatsApp.",
       heading: "Criação de sites para apresentar seu negócio",
-      intro: "Para pequenas empresas e profissionais autônomos que precisam explicar o que fazem, apresentar seus serviços e facilitar o contato. A Digital S&D orienta a organização do conteúdo e o desenvolvimento, com atendimento exclusivamente online.",
+      intro: "Para pequenas empresas e profissionais autônomos que precisam explicar o que fazem, apresentar seus serviços e facilitar o contato. A Digital S&D orienta a organização do conteúdo e o desenvolvimento, com atendimento online.",
       sections: [
         { title: "Quando escolher um site institucional", text: "Esse formato faz sentido quando o visitante precisa conhecer a empresa, comparar serviços e entender como contratar. Uma estrutura possível reúne apresentação, serviços, equipe e contato; a quantidade de páginas é definida pelo conteúdo e pela proposta. Se você precisa promover apenas uma oferta ou campanha, uma landing page pode ser mais adequada." },
         { title: "O que organizamos na proposta", text: "Planejamos páginas, hierarquia de informação, navegação e caminhos de contato. O escopo pode incluir apresentação responsiva, títulos e descrições para buscadores e formulário ou WhatsApp. Painel de edição, agendamento, loja e outras integrações não são presumidos: dependem de avaliação e aprovação específicas. Um site publicado não garante posição no Google nem quantidade de clientes." },
@@ -17,7 +17,7 @@ export const SERVICE_PAGES = {
       title: "Website development for small businesses | Digital S&D",
       description: "Business websites for small companies and independent professionals. Understand scope, materials, updates and support before requesting a proposal.",
       heading: "Website development to present your business",
-      intro: "For small businesses and independent professionals who need to explain what they do, present their services and make contact easier. Digital S&D guides content organisation and development through online-only service.",
+      intro: "For small businesses and independent professionals who need to explain what they do, present their services and make contact easier. Digital S&D guides content organisation and development through online service.",
       sections: [
         { title: "When to choose a business website", text: "This format suits visitors who need to learn about your business, compare services and understand how to hire you. One possible structure includes an introduction, services, team and contact; page count depends on the content and proposal. If you need to promote a single offer or campaign, a landing page may be more appropriate." },
         { title: "What we organise in the proposal", text: "We plan pages, information hierarchy, navigation and contact paths. The scope may include responsive presentation, search titles and descriptions, and a form or WhatsApp link. An editing panel, booking, store or other integrations are not assumed: they require specific assessment and approval. Publishing a website does not guarantee Google rankings or customer numbers." },

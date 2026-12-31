@@ -20,7 +20,7 @@ export function HeroSection({ locale = "pt" }: { locale?: Locale } = {}) {
         <ul className="hero-benefits">{["Orientação em cada etapa", "Design para sua marca", "Adaptado ao celular"].map(item => <li key={item}><CheckCircle size={16} aria-hidden="true" />{t(item)}</li>)}</ul>
       </div>
       {/* Real desktop and mobile captures of the published project. */}
-      <Link href={localizedHref(ERICK_TATTOO.href, locale)} className="hero-showcase" aria-label={t("Conhecer o projeto Erick Tattoo")}>
+      <Link href={localizedHref(ERICK_TATTOO.href, locale)} className="hero-showcase">
         <div className="showcase-halo" aria-hidden="true" />
         <div className="browser-frame"><div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>ericktatoo.pages.dev</span></div>
           <Image src={`${BASE_PATH}${ERICK_TATTOO.cover}`} alt={t("Captura da abertura do site Erick Tattoo no computador")} width={ERICK_TATTOO.width} height={ERICK_TATTOO.height} preload sizes="(min-width: 1024px) 560px, 90vw" />

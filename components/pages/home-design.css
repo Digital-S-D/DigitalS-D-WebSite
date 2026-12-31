@@ -50,7 +50,7 @@
 .mini-offer { display:flex; align-items:center; justify-content:center; gap:8px; }
 .mini-offer i,.mini-offer span { width:22px; height:5px; background:#bfdbfe; }
 .mini-offer b { width:65px; height:17px; background:#2563eb; border-radius:12px; }
-.art-index { position:absolute; right:16px; bottom:10px; font:600 30px Sora,sans-serif; color:#2563eb55; }
+.art-index { position:absolute; right:16px; bottom:10px; font:600 30px Sora,sans-serif; color:#2563eb; }
 .home-page .service-details { border-top:1px solid #cbd5e1; padding-top:6px; }
 .service-details summary { cursor:pointer; color:#1d4ed8; padding:12px 0; min-height:48px; font-weight:600; }
 .service-details[open] summary { margin-bottom:12px; }

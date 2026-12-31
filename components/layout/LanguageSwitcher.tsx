@@ -13,7 +13,7 @@ export function LanguageSwitcher({ locale }: { locale: Locale }) {
         <span key={language} className="inline-flex items-center">
           {index > 0 && <span aria-hidden="true" className="text-gray-500">|</span>}
           <a href={`${BASE_PATH}${localePath(path, language)}`} hrefLang={language === "pt" ? "pt-BR" : "en"} lang={language === "pt" ? "pt-BR" : "en"}
-            aria-label={language === "pt" ? "Português" : "English"} aria-current={language === locale ? "page" : undefined}
+            aria-label={language === "pt" ? "PT — Português" : "EN — English"} aria-current={language === locale ? "page" : undefined}
             onClick={(event) => { event.currentTarget.href = `${BASE_PATH}${localePath(path, language)}${window.location.search}${window.location.hash}`; }}
             className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-white/10 ${language === locale ? "text-white font-semibold underline underline-offset-4" : "text-gray-300"}`}>
             {language === "pt" ? "PT" : "EN"}

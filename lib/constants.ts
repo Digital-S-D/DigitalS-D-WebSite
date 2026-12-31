@@ -26,7 +26,7 @@ export const COMPANY = {
   email:       "digitalsd.contato@gmail.com",
   phone:       "+55 (31) 9 9299-8761",             // SUBSTITUA
   whatsapp:    "5531992998761",                     // SUBSTITUA (só números)
-  serviceMode: "Atendimento exclusivamente online",
+  serviceMode: "Atendimento online",
   year:        new Date().getFullYear(),
 };
 

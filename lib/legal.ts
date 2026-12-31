@@ -261,7 +261,7 @@ export const TERMS_OF_USE: LegalDocumentData = {
       blocks: [
         {
           type: "p",
-          text: `Este site apresenta a ${NAME}, agência de desenvolvimento web com atendimento exclusivamente online, e os seus serviços (como sites institucionais, landing pages e lojas virtuais), voltados a empresas e profissionais autônomos.`,
+          text: `Este site apresenta a ${NAME}, agência de desenvolvimento web com atendimento online, e os seus serviços (como sites institucionais, landing pages e lojas virtuais), voltados a empresas e profissionais autônomos.`,
         },
         { type: "p", text: `Contato: ${EMAIL}.` },
       ],

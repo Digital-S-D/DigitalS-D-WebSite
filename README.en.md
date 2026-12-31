@@ -1,6 +1,6 @@
 # Digital S&D — business website
 
-[Português](README.md) · [Website](https://digitalsd.com.br/) · [Project enquiries](mailto:digitalsd.contato@gmail.com)
+[Português](README.md) · [Website](https://digitalsd.com.br/) · [Project enquiries](mailto:contato@digitalsd.com.br)
 
 ## Purpose and scope
 

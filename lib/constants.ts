@@ -23,7 +23,7 @@ export const COMPANY = {
   name:        "Digital S&D",
   tagline:     "Sites e landing pages para o seu negócio.",
   description: "Design e desenvolvimento web para PMEs e profissionais autônomos.",
-  email:       "digitalsd.contato@gmail.com",
+  email:       "contato@digitalsd.com.br",
   phone:       "+55 (31) 9 9299-8761",             // SUBSTITUA
   whatsapp:    "5531992998761",                     // SUBSTITUA (só números)
   serviceMode: "Atendimento online",

@@ -101,7 +101,7 @@ test("Organization é JSON válido e corresponde à empresa e aos fundadores vis
   assert.equal(organization["@context"], "https://schema.org");
   assert.equal(organization.name, "Digital S&D");
   assert.equal(organization.url, `${origin}/`);
-  assert.equal(organization.email, "digitalsd.contato@gmail.com");
+  assert.equal(organization.email, "contato@digitalsd.com.br");
   assert.equal(organization.telephone, "+5531992998761");
   const visible = decode(home.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "").replace(/<[^>]*>/g, " "));
   for (const person of organization.founder) assert.ok(visible.includes(person.name), person.name);
@@ -157,7 +157,7 @@ test("os três casos apresentam benefícios, tecnologias e contato nos dois idio
       assert.ok(decode(page.html).includes("/?servico="), page.path);
     }
     assert.ok(en.html.includes('lang="en"'));
-    assert.ok(en.html.includes("mailto:digitalsd.contato@gmail.com"));
+    assert.ok(en.html.includes("mailto:contato@digitalsd.com.br"));
     assert.equal(meta(en.html, "og:locale")[0], "en_US");
   }
 });
@@ -274,7 +274,7 @@ test("o formulário evita GET nativo e tem alternativa sem JavaScript nos dois i
     assert.equal(forms.length, 1);
     assert.equal(forms[0].method, "dialog", path);
     assert.match(html, /<noscript>/);
-    assert.match(html, /mailto:digitalsd.contato@gmail.com/);
+    assert.ok(html.includes("mailto:contato@digitalsd.com.br"), path);
   }
 });
 

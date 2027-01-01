@@ -30,7 +30,7 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
                 <h1 className="font-sora font-bold text-4xl md:text-5xl mb-5">Erick Tattoo<span className="block text-gradient text-2xl md:text-3xl mt-4">{t("Realismo em preto e cinza, visto de perto.")}</span></h1>
                 <p className="text-gray-300 text-lg leading-relaxed mb-6">{t("No site que criamos para o Erick, tatuador que atende no Studio 6, no Buritis (Belo Horizonte), você pode ampliar cada traço, acompanhar as sessões e pedir um orçamento pelo WhatsApp.")}</p>
                 <div className="flex flex-wrap gap-3">
-                  <a href={ERICK_TATTOO.website} target="_blank" rel="noopener noreferrer" className="btn-primary">{t("Visitar site publicado")}<ArrowRight size={17} aria-hidden="true" /></a>
+                  <a href={ERICK_TATTOO.website} target="_blank" rel="noopener noreferrer" className="btn-primary">{t("Conhecer o site do Erick Tattoo")}<ArrowRight size={17} aria-hidden="true" /></a>
                   <Link href={localizedHref(quoteHref("Landing Page"), locale)} className="btn-outline">{t("Quero uma landing page ")}</Link>
                 </div>
               </div>

@@ -25,7 +25,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
         { title: "Nos bastidores das parcerias", description: "Menor Índio, Gaabmonte e Menor Sorriso têm um álbum cada. Basta escolher um nome para ver a sessão em vídeo, comparar com as fotos da tatuagem pronta e acessar o perfil da parceria no Instagram." },
         { title: "Orçamento pelo WhatsApp", description: "O visitante descreve a ideia, o tamanho e o local da tatuagem. O site prepara a mensagem para ele revisar e enviar pelo WhatsApp." },
       ],
-      technology: "As fotos foram otimizadas para a web. Os vídeos só carregam quando o visitante aperta o play, para poupar dados de quem navega pelo celular. O conteúdo pré-renderizado e os dados estruturados do site ajudam os buscadores a entender os serviços e o local de atendimento do Erick.",
+      technology: "As fotos foram otimizadas para a web. Os vídeos só carregam quando o visitante aperta o play, para poupar dados de quem navega pelo celular. Mantivemos tudo em uma página, com perguntas frequentes, descrição das fotos, sitemap de imagens e dados estruturados que ajudam os buscadores a entender o trabalho do Erick e onde ele atende.",
     },
     en: {
       heading: "From the first impression to a quote request.",
@@ -35,7 +35,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
         { title: "Behind the scenes with Erick", description: "Menor Índio, Gaabmonte and Menor Sorriso each have an album. Choose a name to watch the session, compare the photos of the finished tattoo and visit the partner’s Instagram profile." },
         { title: "A useful first message", description: "Visitors describe the idea, size and placement. The site prepares a message for them to review and send via WhatsApp." },
       ],
-      technology: "Photos are optimized for the web. Videos only load when visitors press play, saving mobile data. Pre-rendered content and structured data help search engines understand Erick’s services and business location.",
+      technology: "Photos are optimized for the web. Videos only load when visitors press play, saving mobile data. We kept everything on one page, with frequently asked questions, image descriptions, an image sitemap and structured data to help search engines understand Erick’s work and his studio location.",
     },
   },
   "advocacia-digital": {

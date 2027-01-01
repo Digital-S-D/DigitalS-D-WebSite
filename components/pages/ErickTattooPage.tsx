@@ -10,7 +10,7 @@ import { ERICK_TATTOO } from "@/lib/portfolio";
 import { quoteHref } from "@/lib/offers";
 
 const title = "Erick Tattoo — portfólio de tatuagens e vídeos | Digital S&D";
-const description = "Conheça o site do Erick Tattoo, tatuador em Belo Horizonte, com galeria 3D, fotos e vídeos das parcerias e orçamento pelo WhatsApp.";
+const description = "Conheça o site do Erick Tattoo, tatuador no Buritis, em Belo Horizonte, com galeria 3D, fotos e vídeos de parcerias e orçamento pelo WhatsApp.";
 export const metadata = pageMetadata("/portfolio/erick-tattoo/", title, description, {
   url: ERICK_TATTOO.cover, width: ERICK_TATTOO.width, height: ERICK_TATTOO.height, alt: "Captura da abertura do site Erick Tattoo no computador",
 });
@@ -28,7 +28,7 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
               <div>
                 <span className="badge mb-5">{t(ERICK_TATTOO.category)}</span>
                 <h1 className="font-sora font-bold text-4xl md:text-5xl mb-5">Erick Tattoo<span className="block text-gradient text-2xl md:text-3xl mt-4">{t("Realismo em preto e cinza, visto de perto.")}</span></h1>
-                <p className="text-gray-300 text-lg leading-relaxed mb-6">{t("No site que criamos para o Erick, tatuador em Belo Horizonte, você pode ampliar cada traço, acompanhar as sessões e pedir um orçamento pelo WhatsApp.")}</p>
+                <p className="text-gray-300 text-lg leading-relaxed mb-6">{t("No site que criamos para o Erick, tatuador que atende no Studio 6, no Buritis (Belo Horizonte), você pode ampliar cada traço, acompanhar as sessões e pedir um orçamento pelo WhatsApp.")}</p>
                 <div className="flex flex-wrap gap-3">
                   <a href={ERICK_TATTOO.website} target="_blank" rel="noopener noreferrer" className="btn-primary">{t("Visitar site publicado")}<ArrowRight size={17} aria-hidden="true" /></a>
                   <Link href={localizedHref(quoteHref("Landing Page"), locale)} className="btn-outline">{t("Quero uma landing page ")}</Link>

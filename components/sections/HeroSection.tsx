@@ -22,7 +22,7 @@ export function HeroSection({ locale = "pt" }: { locale?: Locale } = {}) {
       {/* Real desktop and mobile captures of the published project. */}
       <Link href={localizedHref(ERICK_TATTOO.href, locale)} className="hero-showcase">
         <div className="showcase-halo" aria-hidden="true" />
-        <div className="browser-frame"><div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>ericktatoo.pages.dev</span></div>
+        <div className="browser-frame"><div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>{new URL(ERICK_TATTOO.website).hostname}</span></div>
           <Image src={`${BASE_PATH}${ERICK_TATTOO.cover}`} alt={t("Captura da abertura do site Erick Tattoo no computador")} width={ERICK_TATTOO.width} height={ERICK_TATTOO.height} preload sizes="(min-width: 1024px) 560px, 90vw" />
         </div>
         <div className="phone-frame"><Image src={`${BASE_PATH}${ERICK_TATTOO.mobileCover}`} alt={t("Captura da abertura do site Erick Tattoo no celular")} width={ERICK_TATTOO.mobileWidth} height={ERICK_TATTOO.mobileHeight} sizes="(min-width: 1024px) 160px, 100px" /></div>

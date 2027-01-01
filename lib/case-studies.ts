@@ -22,7 +22,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
       intro: "Antes de marcar uma sessão, quem procura um tatuador quer ver de perto o acabamento de cada peça. Foi por aí que começamos o site do Erick.",
       features: [
         { title: "Detalhes que dá para ampliar", description: "Com o fundo claro ou escuro, você pode girar a galeria 3D e ampliar cada foto para ver os fios da juba do leão ou o traço de cada letra." },
-        { title: "Nos bastidores das parcerias", description: "Menor Índio, Gaabmonte e Menor Sorriso têm um álbum cada. Basta escolher um nome para ver a sessão em vídeo e comparar com as fotos da tatuagem pronta." },
+        { title: "Nos bastidores das parcerias", description: "Menor Índio, Gaabmonte e Menor Sorriso têm um álbum cada. Basta escolher um nome para ver a sessão em vídeo, comparar com as fotos da tatuagem pronta e acessar o perfil da parceria no Instagram." },
         { title: "Orçamento pelo WhatsApp", description: "O visitante descreve a ideia, o tamanho e o local da tatuagem. O site prepara a mensagem para ele revisar e enviar pelo WhatsApp." },
       ],
       technology: "As fotos foram otimizadas para a web. Os vídeos só carregam quando o visitante aperta o play, para poupar dados de quem navega pelo celular.",
@@ -32,7 +32,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
       intro: "Before booking a session, people want a close look at the artist’s work. That was our starting point for Erick’s website.",
       features: [
         { title: "A closer look at the details", description: "In light or dark mode, visitors can spin the 3D gallery and zoom in to see individual hairs in the lion’s mane or the curves of each letter." },
-        { title: "Behind the scenes with Erick", description: "Menor Índio, Gaabmonte and Menor Sorriso each have an album. Choose a name to watch the session and compare it with photos of the finished tattoo." },
+        { title: "Behind the scenes with Erick", description: "Menor Índio, Gaabmonte and Menor Sorriso each have an album. Choose a name to watch the session, compare the photos of the finished tattoo and visit the partner’s Instagram profile." },
         { title: "A useful first message", description: "Visitors describe the idea, size and placement. The site prepares a message for them to review and send via WhatsApp." },
       ],
       technology: "Photos are optimized for the web. Videos only load when visitors press play, saving mobile data.",

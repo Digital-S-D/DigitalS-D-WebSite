@@ -71,7 +71,7 @@ export default function ErickTattooPage({ locale = "pt" }: { locale?: Locale } =
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Galeria 3D no computador")}</figcaption>
               </figure>
               <figure>
-                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/colaboracoes.webp`} alt={t("Parceria com Menor Índio no computador")} width={1360} height={960} sizes="(min-width: 768px) 540px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
+                <ProjectImage locale={locale} src={`${BASE_PATH}/images/portfolio/erick-tattoo/colaboracoes.jpg`} alt={t("Parceria com Menor Índio no computador")} width={1519} height={880} sizes="(min-width: 768px) 540px, 100vw" className="w-full h-auto rounded-xl border border-white/20" />
                 <figcaption className="text-gray-400 text-sm mt-3">{t("Parceria com Menor Índio no computador")}</figcaption>
               </figure>
               <figure>

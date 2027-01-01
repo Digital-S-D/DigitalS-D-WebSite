@@ -16,7 +16,7 @@ export const ERICK_TATTOO = {
   mobileCover: "/images/portfolio/erick-tattoo/mobile.webp",
   mobileWidth: 780,
   mobileHeight: 1600,
-  website: "https://ericktatoo.pages.dev/",
+  website: "https://ericktattoo.com.br/",
   width: 1360,
   height: 960,
 };
